@@ -1,0 +1,402 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact Us | Patel International School{% endblock %}
+
+{% block content %}
+
+<!-- ===================================
+     CONTACT US PAGE BANNER
+=================================== -->
+<section class="contact-banner">
+    <div class="container text-center">
+
+        <h6 class="contact-banner-subtitle">
+            PATEL INTERNATIONAL SCHOOL
+        </h6>
+
+        <h1 class="contact-banner-title">
+            Contact Us
+        </h1>
+
+        <div class="contact-breadcrumb">
+            <a href="{% url 'home' %}">Home</a>
+            <span class="mx-2">/</span>
+            <span>Contact Us</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===================================
+     CONTACT INFORMATION SECTION
+=================================== -->
+<section class="contact-info-section py-5">
+    <div class="container py-lg-4">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+            <h6 class="contact-info-subtitle">
+                GET IN TOUCH
+            </h6>
+
+            <h2 class="contact-info-heading">
+                Our Contact <span>Information</span>
+            </h2>
+
+            <p class="contact-info-description mx-auto">
+                Have questions about admissions, academics,
+                or school facilities? Get in touch with
+                our team for more information.
+            </p>
+        </div>
+
+        <!-- Contact Cards -->
+        <div class="row g-4">
+
+            <!-- Address -->
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-info-card h-100">
+
+                    <div class="contact-info-icon">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+
+                    <h4>School Address</h4>
+
+                    <p>
+                        Patel International School<br>
+                        Knowledge Park, Sector 5<br>
+                        Ahmedabad, Gujarat, 380015
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-info-card h-100">
+
+                    <div class="contact-info-icon">
+                        <i class="bi bi-telephone-fill"></i>
+                    </div>
+
+                    <h4>Phone Number</h4>
+
+                    <p>
+                        +91 98765 43210<br>
+                        +91 91234 56780
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-info-card h-100">
+
+                    <div class="contact-info-icon">
+                        <i class="bi bi-envelope-fill"></i>
+                    </div>
+
+                    <h4>Email Address</h4>
+
+                    <p>
+                        pis.anand2026@gmail.com<br>
+                        pis.admissionoffice@gmail.com
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Office Hours -->
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-info-card h-100">
+
+                    <div class="contact-info-icon">
+                        <i class="bi bi-clock-fill"></i>
+                    </div>
+
+                    <h4>Office Hours</h4>
+
+                    <p>
+                        Monday – Saturday<br>
+                        8:00 AM – 4:00 PM
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================================
+     CONTACT ENQUIRY FORM SECTION
+=================================== -->
+<section class="contact-form-section py-5" id='contact-enquiry'>
+    <div class="container py-lg-4">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Left Side Content -->
+            <div class="col-lg-5">
+
+                <h6 class="contact-form-subtitle">
+                    WE ARE HERE TO HELP
+                </h6>
+
+                <h2 class="contact-form-heading">
+                    Send Us a <span>Message</span>
+                </h2>
+
+                <p class="contact-form-description">
+                    Have a question about admissions,
+                    academics, facilities, or school activities?
+                    We'd love to hear from you.
+                </p>
+
+                <p class="contact-form-description">
+                    Fill out the enquiry form and our team
+                    will be happy to assist you.
+                </p>
+
+                <!-- Highlights -->
+                <div class="contact-form-highlight">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span>Admission-related enquiries</span>
+                </div>
+
+                <div class="contact-form-highlight">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span>Academic information</span>
+                </div>
+
+                <div class="contact-form-highlight">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span>General school enquiries</span>
+                </div>
+
+            </div>
+
+            <!-- Right Side Form -->
+            <div class="col-lg-7">
+
+                <div class="contact-form-card">
+
+                    <h3 class="contact-form-card-title mb-4">
+                        Get in Touch
+                    </h3>
+                    {% if messages %}
+                    {% for message in messages %}
+                    <div class="alert {% if message.tags == 'success' %}alert-success{% else %}alert-danger{% endif %}"
+                        role="alert">
+                        {{ message }}
+                    </div>
+                    {% endfor %}
+                    {% endif %}
+                    <!-- Frontend-only form -->
+                    <form id="contact-enquiry-form" method='POST' action="{% url 'contact' %}">
+                        {% csrf_token %}
+                        <div class="row g-3">
+
+                            <!-- Full Name -->
+                            <div class="col-md-6">
+                                <label for="contactName" class="form-label">
+                                    Full Name *
+                                </label>
+
+                                <input type="text" class="form-control contact-input" id="contactName" name="name"
+                                    placeholder="Enter your full name" autocomplete="name" required>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="col-md-6">
+                                <label for="contactEmail" class="form-label">
+                                    Email Address *
+                                </label>
+
+                                <input type="email" class="form-control contact-input" id="contactEmail" name="email"
+                                    placeholder="Enter your email" autocomplete="email" required>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="col-md-6">
+                                <label for="contactPhone" class="form-label">
+                                    Phone Number *
+                                </label>
+
+                                <input type="tel" class="form-control contact-input" id="contactPhone" name="phone"
+                                    placeholder="Enter your phone number" autocomplete="tel" required>
+                            </div>
+
+                            <!-- Subject -->
+                            <div class="col-md-6">
+                                <label for="contactSubject" class="form-label">
+                                    Subject *
+                                </label>
+
+                                <select class="form-select contact-input" id="contactSubject" name="subject" required>
+
+                                    <option value="" selected disabled>
+                                        Select Subject
+                                    </option>
+
+                                    <option value="admission">
+                                        Admission Enquiry
+                                    </option>
+
+                                    <option value="academics">
+                                        Academics
+                                    </option>
+
+                                    <option value="facilities">
+                                        School Facilities
+                                    </option>
+
+                                    <option value="general">
+                                        General Enquiry
+                                    </option>
+
+                                </select>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="col-12">
+                                <label for="contactMessage" class="form-label">
+                                    Your Message *
+                                </label>
+
+                                <textarea class="form-control contact-input" id="contactMessage" name="message" rows="5"
+                                    placeholder="Write your message here..." required></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="col-12 mt-4">
+
+                                <button type="submit" class="btn contact-submit-btn">
+                                    Send Message
+                                    <i class="bi bi-send-fill ms-2"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                    <p class="contact-form-note mt-3 mb-0">
+                        Form submissions will be enabled
+                        when backend integration is completed.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ===================================
+     SCHOOL LOCATION SECTION
+=================================== -->
+<section class="school-location-section py-5">
+    <div class="container py-lg-4">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+
+            <h6 class="location-subtitle">
+                FIND OUR SCHOOL
+            </h6>
+
+            <h2 class="location-heading">
+                Our <span>Location</span>
+            </h2>
+
+            <p class="location-description mx-auto">
+                Planning to visit Patel International School?
+                Find our location and get in touch with us
+                for directions or campus visit enquiries.
+            </p>
+
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+
+            <!-- Left: Location Information -->
+            <div class="col-lg-4">
+
+                <div class="location-info-card h-100">
+
+                    <div class="location-icon">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+
+                    <h3>Visit Our Campus</h3>
+
+                    <p>
+                        We welcome enquiries from parents
+                        and guardians interested in learning
+                        more about our school.
+                    </p>
+
+                    <div class="location-address">
+                        <i class="bi bi-pin-map-fill"></i>
+
+                        <div>
+                            <strong>School Address</strong>
+                            <p class="mb-0">
+                                Patel International School<br>
+                                Knowledge Park, Sector 5<br>
+                                Ahmedabad, Gujarat, 380015
+                            </p>
+                        </div>
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Patel+International+School"
+                        target="_blank" rel="noopener noreferrer" class="btn location-direction-btn">
+
+                        <i class="bi bi-signpost-2-fill me-2"></i>
+                        Find on Google Maps
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Right: Map Placeholder -->
+            <div class="col-lg-8">
+
+                <div class="location-map-placeholder h-100">
+
+                    <div class="text-center">
+
+                        <i class="bi bi-map location-map-icon"></i>
+
+                        <h3>Explore Our Location</h3>
+
+                        <p>
+                            The school's verified map location
+                            will be displayed here.
+                        </p>
+
+                        <span class="location-map-note">
+                            Map integration coming soon
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

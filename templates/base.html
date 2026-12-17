@@ -1,0 +1,219 @@
+
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Patel International School{% endblock %}</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="icon" type="image/png" href="{% static 'favicon2.png' %}">
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+
+            <a class="navbar-brand me-4" href="{% url 'home' %}">
+                <img src="{% static 'logo.webp' %}"
+                     alt="Patel International School Logo"
+                     width="65" height="65"
+                     class="rounded-circle"
+                     style="object-fit: cover;">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'home' %}">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'about' %}">
+                            About Us
+                        </a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle"
+                           href="#"
+                           id="navbarDropdown"
+                           role="button"
+                           data-bs-toggle="dropdown"
+                           aria-expanded="false">
+                            Academics
+                        </a>
+
+                        <ul class="dropdown-menu"
+                            aria-labelledby="navbarDropdown">
+
+                            <li>
+                                <a class="dropdown-item" href="{% url 'curriculum' %}">
+                                    Curriculum
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="{% url 'classes' %}">
+                                    Classes
+                                </a>
+                            </li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'facilities' %}">
+                            Facilities
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'gallery' %}">
+                            Gallery
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'contact' %}">
+                            Contact Us
+                        </a>
+                    </li>
+
+                </ul>
+
+                <a href="{% url 'home' %}#admission-enquiry"
+                   class="btn enquire-btn">
+                    Enquire Now
+                </a>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Unique content for each page -->
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="school-footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- School Information -->
+                <div class="col-lg-4 col-md-6">
+                    <h4>Patel International School</h4>
+
+                    <p>
+                        Inspiring Minds, Building Bright Futures.
+                        Creating a supportive environment where
+                        students learn, explore, and grow.
+                    </p>
+
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-4 col-md-6">
+                    <h4>Quick Links</h4>
+
+                    <ul class="footer-links">
+                        <li>
+                            <a href="{% url 'home' %}">Home</a>
+                        </li>
+                        <li>
+                            <a href="{% url 'about' %}">About Us</a>
+                        </li>
+                        <li><a href="#">Academics</a></li>
+                        <li><a href="{% url 'facilities' %}">Facilities</a></li>
+                        <li><a href="{% url 'gallery' %}">Gallery</a></li>
+                        <li><a href="{% url 'contact' %}">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="col-lg-4 col-md-12">
+                    <h4>Contact Us</h4>
+
+                    <p>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        Patel International School,
+                        Knowledge Park, Sector 5,
+                        Ahmedabad, Gujarat - 380015
+                    </p>
+
+                    <p>
+                        <i class="bi bi-telephone-fill"></i>
+                        +91 98765 43210
+                    </p>
+
+                    <p>
+                        <i class="bi bi-envelope-fill"></i>
+                        pis.anand2026@gmail.com
+                    </p>
+
+                    <a href="{% url 'home' %}#admission-enquiry"
+                       class="btn footer-enquire-btn">
+                        Enquire Now
+                    </a>
+                </div>
+
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="text-center footer-bottom">
+                <p class="mb-0">
+                    &copy; 2026 Patel International School.
+                    All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    {% block extra_js %}{% endblock %}
+
+</body>
+</html>

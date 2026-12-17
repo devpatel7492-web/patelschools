@@ -1,0 +1,2872 @@
+ /* Main Navbar */
+ .custom-navbar {
+     background-color: #172D46;
+     padding: 15px 30px;
+ }
+
+ /* Navbar Links */
+ .custom-navbar .nav-link {
+     color: white;
+     font-weight: 500;
+     margin: 0 8px;
+     transition: 0.3s;
+ }
+
+ .custom-navbar .nav-link:hover {
+     color: #D6AD52;
+ }
+
+ /* Enquire Now Button */
+ .enquire-btn {
+     background-color: #D6AD52;
+     color: #172D46;
+     font-weight: bold;
+     border-radius: 6px;
+     padding: 10px 20px;
+     border: none;
+ }
+
+ .enquire-btn:hover {
+     background-color: #F0CC75;
+     color: #172D46;
+ }
+
+ /* Dropdown */
+ .custom-navbar .dropdown-menu {
+     border: none;
+     border-radius: 8px;
+ }
+
+ .custom-navbar .dropdown-item:hover {
+     background-color: #172D46;
+     color: white;
+ }
+
+ .carousel-img {
+     width: 100%;
+     height: 500px;
+     object-fit: cover;
+     filter: brightness(75%);
+ }
+
+ @media (max-width: 768px) {
+     .carousel-img {
+         height: 280px;
+     }
+ }
+
+ /* About Our School Section */
+
+ .about-section {
+     background-color: #ffffff;
+     padding: 80px 0;
+ }
+
+ .about-subtitle {
+     color: #C59B39;
+     font-weight: 700;
+     letter-spacing: 2px;
+ }
+
+ .about-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     line-height: 1.3;
+ }
+
+ .about-heading span {
+     color: #C59B39;
+ }
+
+ .about-text {
+     color: #555;
+     font-size: 17px;
+     line-height: 1.9;
+     text-align: justify;
+ }
+
+ .about-btn {
+     background-color: #D6AD52;
+     color: #172D46;
+     font-weight: 600;
+     padding: 12px 28px;
+     border-radius: 6px;
+ }
+
+ .about-btn:hover {
+     background-color: #172D46;
+     color: white;
+ }
+
+ .about-image {
+     width: 100%;
+     height: 400px;
+     object-fit: cover;
+     border-radius: 15px;
+     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+ }
+
+ @media (max-width: 768px) {
+     .about-heading {
+         font-size: 28px;
+     }
+
+     .about-image {
+         height: auto;
+     }
+ }
+
+ .about-text {
+     text-align: left;
+ }
+
+ /* Why Choose Us Section */
+
+ .why-choose-section {
+     background-color: #f5f7fa;
+     padding: 80px 0;
+ }
+
+ .why-subtitle {
+     color: #C59B39;
+     font-weight: 700;
+     letter-spacing: 2px;
+ }
+
+ .why-heading {
+     color: #172D46;
+     font-size: 36px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .why-card {
+     border: none;
+     border-radius: 15px;
+     background-color: white;
+     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
+
+ .why-card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+ }
+
+ .why-icon {
+     width: 75px;
+     height: 75px;
+     background-color: #172D46;
+     color: #D6AD52;
+     border-radius: 50%;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 32px;
+     margin: 0 auto 25px;
+ }
+
+ .why-card .card-title {
+     color: #172D46;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .why-card .card-text {
+     color: #666;
+     font-size: 15px;
+     line-height: 1.7;
+ }
+
+ @media (max-width: 768px) {
+     .why-heading {
+         font-size: 28px;
+     }
+ }
+
+ /* Academics & Facilities Highlights */
+
+ .explore-section {
+     background-color: #ffffff;
+     padding: 80px 0;
+ }
+
+ .explore-subtitle {
+     color: #C59B39;
+     font-weight: 700;
+     letter-spacing: 2px;
+ }
+
+ .explore-heading {
+     color: #172D46;
+     font-size: 36px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .explore-card {
+     border: none;
+     border-radius: 15px;
+     overflow: hidden;
+     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
+
+ .explore-card:hover {
+     transform: translateY(-6px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+ }
+
+ .explore-img {
+     width: 100%;
+     height: 280px;
+     object-fit: cover;
+ }
+
+ .explore-card .card-title {
+     color: #172D46;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .explore-card .card-text {
+     color: #666;
+     line-height: 1.8;
+ }
+
+ .explore-btn {
+     background-color: #D6AD52;
+     color: #172D46;
+     font-weight: 600;
+     padding: 10px 22px;
+     border-radius: 6px;
+ }
+
+ .explore-btn:hover {
+     background-color: #172D46;
+     color: white;
+ }
+
+ @media (max-width: 768px) {
+     .explore-heading {
+         font-size: 28px;
+     }
+
+     .explore-img {
+         height: 220px;
+     }
+ }
+
+ /* Admission Enquiry Section */
+
+ .admission-section {
+     background: linear-gradient(135deg, #172D46, #294D70);
+     color: white;
+     padding: 80px 0;
+ }
+
+ .admission-subtitle {
+     color: #D6AD52;
+     font-weight: 700;
+     letter-spacing: 2px;
+ }
+
+ .admission-heading {
+     font-size: 40px;
+     font-weight: 700;
+     line-height: 1.3;
+ }
+
+ .admission-heading span {
+     color: #D6AD52;
+ }
+
+ .admission-text {
+     font-size: 17px;
+     line-height: 1.9;
+     color: #e0e0e0;
+ }
+
+ .admission-features p {
+     font-size: 16px;
+     margin-bottom: 15px;
+ }
+
+ .admission-features i {
+     color: #D6AD52;
+     margin-right: 10px;
+ }
+
+ .admission-card {
+     border: none;
+     border-radius: 15px;
+     color: #172D46;
+     box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+ }
+
+ .admission-card h3 {
+     font-weight: 700;
+     color: #172D46;
+ }
+
+ .admission-card .form-control,
+ .admission-card .form-select {
+     padding: 12px;
+     border-radius: 8px;
+ }
+
+ .admission-btn {
+     background-color: #D6AD52;
+     color: #172D46;
+     font-weight: 700;
+     padding: 13px;
+     border-radius: 8px;
+     border: none;
+ }
+
+ .admission-btn:hover {
+     background-color: #172D46;
+     color: white;
+ }
+
+ @media (max-width: 768px) {
+     .admission-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* School Footer */
+
+ .school-footer {
+     background-color: #172D46;
+     color: #ffffff;
+     padding: 65px 0 20px;
+ }
+
+ .school-footer h4 {
+     color: #D6AD52;
+     font-size: 21px;
+     font-weight: 700;
+     margin-bottom: 25px;
+ }
+
+ .school-footer p {
+     color: #d5dce5;
+     font-size: 15px;
+     line-height: 1.8;
+ }
+
+ .footer-links {
+     list-style: none;
+     padding: 0;
+ }
+
+ .footer-links li {
+     margin-bottom: 12px;
+ }
+
+ .footer-links a {
+     color: #d5dce5;
+     text-decoration: none;
+     transition: color 0.3s ease;
+ }
+
+ .footer-links a:hover {
+     color: #D6AD52;
+ }
+
+ .footer-social {
+     display: flex;
+     gap: 15px;
+     margin-top: 20px;
+ }
+
+ .footer-social a {
+     color: #D6AD52;
+     font-size: 23px;
+     transition: color 0.3s ease;
+ }
+
+ .footer-social a:hover {
+     color: white;
+ }
+
+ .school-footer .bi {
+     margin-right: 8px;
+     color: #D6AD52;
+ }
+
+ .footer-enquire-btn {
+     background-color: #D6AD52;
+     color: #172D46;
+     font-weight: 700;
+     padding: 10px 25px;
+     border-radius: 6px;
+ }
+
+ .footer-enquire-btn:hover {
+     background-color: white;
+     color: #172D46;
+ }
+
+ .footer-divider {
+     border-color: #718096;
+     margin-top: 40px;
+ }
+
+ .footer-bottom p {
+     font-size: 14px;
+     color: #cbd5e1;
+ }
+
+ /* ===================================
+   ABOUT US PAGE - BANNER
+=================================== */
+
+ .about-page-banner {
+     background: linear-gradient(135deg,
+             #172D46 0%,
+             #294D70 100%);
+     padding: 100px 0;
+     color: white;
+ }
+
+ .about-page-subtitle {
+     color: #D6AD52;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 3px;
+     margin-bottom: 15px;
+ }
+
+ .about-page-heading {
+     font-size: 48px;
+     font-weight: 700;
+     margin-bottom: 20px;
+ }
+
+ .about-breadcrumb {
+     font-size: 16px;
+     color: #ffffff;
+ }
+
+ .about-breadcrumb a {
+     color: #D6AD52;
+     text-decoration: none;
+ }
+
+ .about-breadcrumb a:hover {
+     color: white;
+ }
+
+ @media (max-width: 768px) {
+     .about-page-banner {
+         padding: 70px 0;
+     }
+
+     .about-page-heading {
+         font-size: 34px;
+     }
+ }
+
+ /* ===================================
+   ABOUT PAGE - WHO WE ARE
+=================================== */
+
+ .about-introduction {
+     background-color: #ffffff;
+ }
+
+ .about-intro-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .about-intro-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     line-height: 1.3;
+ }
+
+ .about-intro-heading span {
+     color: #C59B39;
+ }
+
+ .about-intro-text {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.9;
+     margin-bottom: 18px;
+ }
+
+ .about-intro-highlight {
+     display: flex;
+     align-items: center;
+     gap: 12px;
+     color: #172D46;
+     font-size: 17px;
+     font-weight: 600;
+ }
+
+ .about-intro-highlight i {
+     color: #C59B39;
+     font-size: 26px;
+ }
+
+ .about-intro-image-wrapper {
+     overflow: hidden;
+     border-radius: 15px;
+     box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+ }
+
+ .about-intro-image {
+     width: 100%;
+     height: 420px;
+     object-fit: cover;
+     transition: transform 0.4s ease;
+ }
+
+ .about-intro-image-wrapper:hover .about-intro-image {
+     transform: scale(1.04);
+ }
+
+ @media (max-width: 768px) {
+     .about-intro-heading {
+         font-size: 29px;
+     }
+
+     .about-intro-image {
+         height: auto;
+     }
+ }
+
+ /* Mission & Vision Section */
+
+ .mission-vision-section {
+     background-color: #f5f7fa;
+ }
+
+ .mission-subtitle {
+     color: #C59B39;
+     font-weight: 700;
+     letter-spacing: 2px;
+ }
+
+ .mission-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+ }
+
+ .mission-heading span {
+     color: #C59B39;
+ }
+
+ .mission-card {
+     border: none;
+     border-radius: 15px;
+     background: white;
+     box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .mission-card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+ }
+
+ .mission-icon {
+     width: 70px;
+     height: 70px;
+     border-radius: 50%;
+     background-color: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+     margin-bottom: 25px;
+ }
+
+ .mission-card h3 {
+     color: #172D46;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .mission-card p {
+     color: #555;
+     font-size: 16px;
+     line-height: 1.9;
+ }
+
+ @media (max-width: 768px) {
+     .mission-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* ===================================
+   ABOUT PAGE - CORE VALUES
+=================================== */
+
+ .core-values-section {
+     background-color: #ffffff;
+ }
+
+ .values-subtitle {
+     color: #C59B39;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 12px;
+ }
+
+ .values-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+ }
+
+ .values-heading span {
+     color: #C59B39;
+ }
+
+ .value-card {
+     border: 1px solid #edf0f4;
+     border-radius: 15px;
+     background-color: #ffffff;
+     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .value-card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+ }
+
+ .value-icon {
+     width: 75px;
+     height: 75px;
+     margin: 0 auto 25px;
+     border-radius: 50%;
+     background-color: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+ }
+
+ .value-card h4 {
+     color: #172D46;
+     font-size: 21px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .value-card p {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.8;
+ }
+
+ @media (max-width: 768px) {
+     .values-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* ===================================
+   ABOUT PAGE - PRINCIPAL'S MESSAGE
+=================================== */
+
+ .principal-section {
+     background: linear-gradient(135deg, #172D46, #294D70);
+     color: #ffffff;
+ }
+
+ .principal-image-wrapper {
+     border-radius: 18px;
+     overflow: hidden;
+     border: 5px solid #D6AD52;
+     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+ }
+
+ .principal-image {
+     width: 100%;
+     height: 450px;
+     object-fit: cover;
+ }
+
+ .principal-subtitle {
+     color: #D6AD52;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .principal-heading {
+     font-size: 40px;
+     font-weight: 700;
+     color: #ffffff;
+ }
+
+ .principal-heading span {
+     color: #D6AD52;
+ }
+
+ .principal-quote-icon {
+     font-size: 55px;
+     color: #D6AD52;
+     line-height: 1;
+     margin-bottom: 10px;
+ }
+
+ .principal-text {
+     font-size: 16px;
+     line-height: 1.9;
+     color: #e5eaf0;
+     margin-bottom: 18px;
+ }
+
+ .principal-signature {
+     border-left: 3px solid #D6AD52;
+     padding-left: 18px;
+ }
+
+ .principal-signature h5 {
+     color: #D6AD52;
+     font-weight: 700;
+     margin-bottom: 5px;
+ }
+
+ .principal-signature span {
+     color: #d5dce5;
+     font-size: 14px;
+ }
+
+ @media (max-width: 768px) {
+     .principal-heading {
+         font-size: 30px;
+     }
+
+     .principal-image {
+         height: 350px;
+     }
+ }
+
+
+ /* CURRICULUM BANNER */
+
+ .curriculum-banner {
+     background: linear-gradient(135deg, #172D46, #294D70);
+     padding: 100px 0;
+     color: #ffffff;
+ }
+
+ .curriculum-banner .curriculum-subtitle {
+     color: #D6AD52;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 3px;
+     margin-bottom: 15px;
+ }
+
+ .curriculum-banner .curriculum-title {
+     color: #ffffff;
+     font-size: 48px;
+     font-weight: 700;
+     margin-bottom: 20px;
+ }
+
+ .curriculum-banner .curriculum-breadcrumb {
+     color: #ffffff;
+     font-size: 16px;
+ }
+
+ .curriculum-banner .curriculum-breadcrumb a {
+     color: #D6AD52;
+     text-decoration: none;
+ }
+
+ .curriculum-banner .curriculum-breadcrumb a:hover {
+     color: #ffffff;
+ }
+
+ @media (max-width: 768px) {
+     .curriculum-banner {
+         padding: 70px 0;
+     }
+
+     .curriculum-banner .curriculum-title {
+         font-size: 34px;
+     }
+ }
+
+ /* ===================================
+   CURRICULUM - ACADEMIC APPROACH
+=================================== */
+
+ .academic-approach-section {
+     background-color: #ffffff;
+ }
+
+ .academic-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .academic-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     line-height: 1.3;
+ }
+
+ .academic-heading span {
+     color: #C59B39;
+ }
+
+ .academic-text {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.9;
+     margin-bottom: 18px;
+ }
+
+ .academic-highlight {
+     display: flex;
+     align-items: center;
+     gap: 12px;
+     color: #172D46;
+     font-size: 17px;
+     font-weight: 600;
+ }
+
+ .academic-highlight i {
+     color: #C59B39;
+     font-size: 26px;
+ }
+
+ .academic-image-wrapper {
+     overflow: hidden;
+     border-radius: 15px;
+     box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+ }
+
+ .academic-image {
+     width: 100%;
+     height: 420px;
+     object-fit: cover;
+     transition: transform 0.4s ease;
+ }
+
+ .academic-image-wrapper:hover .academic-image {
+     transform: scale(1.04);
+ }
+
+ @media (max-width: 768px) {
+     .academic-heading {
+         font-size: 29px;
+     }
+
+     .academic-image {
+         height: auto;
+     }
+ }
+
+
+ /* ===================================
+   CURRICULUM OVERVIEW
+=================================== */
+
+ .curriculum-overview {
+     background-color: #f5f7fa;
+ }
+
+ .overview-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .overview-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+ }
+
+ .overview-heading span {
+     color: #C59B39;
+ }
+
+ .overview-card {
+     border: none;
+     border-radius: 15px;
+     background: #ffffff;
+     box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .overview-card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+ }
+
+ .overview-icon {
+     width: 70px;
+     height: 70px;
+     border-radius: 50%;
+     background: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+     margin-bottom: 25px;
+ }
+
+ .overview-card h3 {
+     color: #172D46;
+     font-size: 23px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .overview-card p {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.9;
+ }
+
+ @media (max-width: 768px) {
+     .overview-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* ===================================
+   CURRICULUM - TEACHING METHODOLOGY
+=================================== */
+
+ .teaching-methodology {
+     background-color: #ffffff;
+ }
+
+ .teaching-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .teaching-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+ }
+
+ .teaching-heading span {
+     color: #C59B39;
+ }
+
+ .teaching-card {
+     background: #f8f9fb;
+     padding: 35px 25px;
+     border-radius: 15px;
+     border-bottom: 4px solid #D6AD52;
+     text-align: center;
+     transition: all 0.3s ease;
+ }
+
+ .teaching-card:hover {
+     background-color: #172D46;
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+ }
+
+ .teaching-icon {
+     width: 75px;
+     height: 75px;
+     background-color: #172D46;
+     color: #D6AD52;
+     border-radius: 50%;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+     margin: 0 auto 25px;
+ }
+
+ .teaching-card:hover .teaching-icon {
+     background-color: #D6AD52;
+     color: #172D46;
+ }
+
+ .teaching-card h4 {
+     color: #172D46;
+     font-size: 20px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .teaching-card p {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.8;
+     margin-bottom: 0;
+ }
+
+ .teaching-card:hover h4,
+ .teaching-card:hover p {
+     color: #ffffff;
+ }
+
+ @media (max-width: 768px) {
+     .teaching-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* ===================================
+   CURRICULUM - BEYOND ACADEMICS
+=================================== */
+
+ .beyond-academics {
+     background-color: #f5f7fa;
+ }
+
+ .beyond-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .beyond-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .beyond-heading span {
+     color: #C59B39;
+ }
+
+ .beyond-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.8;
+     max-width: 700px;
+ }
+
+ .beyond-card {
+     background-color: #ffffff;
+     padding: 35px 25px;
+     border-radius: 15px;
+     text-align: center;
+     border-top: 4px solid #D6AD52;
+     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .beyond-card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+ }
+
+ .beyond-icon {
+     width: 75px;
+     height: 75px;
+     margin: 0 auto 25px;
+     border-radius: 50%;
+     background-color: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+ }
+
+ .beyond-card h4 {
+     color: #172D46;
+     font-size: 20px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .beyond-card p {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.8;
+     margin-bottom: 0;
+ }
+
+ @media (max-width: 768px) {
+     .beyond-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* ===================================
+   CLASSES PAGE - BANNER
+=================================== */
+
+ .classes-banner {
+     background: linear-gradient(135deg, #172D46 0%, #294D70 100%);
+     padding: 100px 0;
+     color: #ffffff;
+ }
+
+ .classes-subtitle {
+     color: #D6AD52;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 3px;
+     margin-bottom: 15px;
+ }
+
+ .classes-title {
+     color: #ffffff;
+     font-size: 48px;
+     font-weight: 700;
+     margin-bottom: 20px;
+ }
+
+ .classes-breadcrumb {
+     color: #ffffff;
+     font-size: 16px;
+ }
+
+ .classes-breadcrumb a {
+     color: #D6AD52;
+     text-decoration: none;
+ }
+
+ .classes-breadcrumb a:hover {
+     color: #ffffff;
+ }
+
+ @media (max-width: 768px) {
+     .classes-banner {
+         padding: 70px 0;
+     }
+
+     .classes-title {
+         font-size: 34px;
+     }
+ }
+
+ /* ===================================
+   CLASSES PAGE - ACADEMIC LEVELS
+=================================== */
+
+ .academic-levels-section {
+     background-color: #f5f7fa;
+ }
+
+ .levels-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .levels-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .levels-heading span {
+     color: #C59B39;
+ }
+
+ .levels-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.8;
+     max-width: 700px;
+ }
+
+ /* Academic Cards */
+
+ .level-card {
+     background-color: #ffffff;
+     border: none;
+     border-radius: 15px;
+     border-bottom: 4px solid #D6AD52;
+     box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .level-card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+ }
+
+ .level-card .card-body {
+     display: flex;
+     flex-direction: column;
+ }
+
+ /* Icons */
+
+ .level-icon {
+     width: 75px;
+     height: 75px;
+     border-radius: 50%;
+     background-color: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+     margin-bottom: 25px;
+ }
+
+ /* Card Content */
+
+ .level-card h3 {
+     color: #172D46;
+     font-size: 24px;
+     font-weight: 700;
+     margin-bottom: 12px;
+ }
+
+ .level-grade {
+     display: inline-block;
+     align-self: flex-start;
+     background-color: #fff5dc;
+     color: #9a741e;
+     font-size: 14px;
+     font-weight: 700;
+     padding: 8px 15px;
+     border-radius: 25px;
+     margin-bottom: 20px;
+ }
+
+ .level-description {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.9;
+     margin-bottom: 25px;
+ }
+
+ .level-footer {
+     color: #172D46;
+     font-size: 15px;
+     font-weight: 600;
+     border-top: 1px solid #eeeeee;
+     padding-top: 20px;
+     margin-top: auto;
+ }
+
+ .level-footer i {
+     color: #C59B39;
+     margin-right: 8px;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+     .levels-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* ===================================
+   CLASSES PAGE - SUBJECTS WE OFFER
+=================================== */
+
+ .subjects-section {
+     background-color: #ffffff;
+ }
+
+ .subjects-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .subjects-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .subjects-heading span {
+     color: #C59B39;
+ }
+
+ .subjects-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.8;
+     max-width: 700px;
+ }
+
+ /* Subject Cards */
+
+ .subject-card {
+     background-color: #f8f9fb;
+     padding: 35px 30px;
+     border-radius: 15px;
+     border-left: 4px solid #D6AD52;
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease,
+         background-color 0.3s ease;
+ }
+
+ .subject-card:hover {
+     background-color: #172D46;
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+ }
+
+ /* Subject Icons */
+
+ .subject-icon {
+     width: 70px;
+     height: 70px;
+     border-radius: 50%;
+     background-color: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 28px;
+     margin-bottom: 25px;
+ }
+
+ .subject-card:hover .subject-icon {
+     background-color: #D6AD52;
+     color: #172D46;
+ }
+
+ /* Subject Content */
+
+ .subject-card h4 {
+     color: #172D46;
+     font-size: 22px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .subject-card p {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.8;
+     margin-bottom: 0;
+ }
+
+ .subject-card:hover h4,
+ .subject-card:hover p {
+     color: #ffffff;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+     .subjects-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* ===================================
+   CLASSES PAGE - LEARNING EXPERIENCE
+=================================== */
+
+ .learning-experience-section {
+     background-color: #f5f7fa;
+ }
+
+ .learning-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .learning-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .learning-heading span {
+     color: #C59B39;
+ }
+
+ .learning-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.8;
+     max-width: 700px;
+ }
+
+ /* Learning Cards */
+
+ .learning-card {
+     background-color: #ffffff;
+     padding: 35px 25px;
+     border-radius: 15px;
+     border-top: 4px solid #D6AD52;
+     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+     text-align: center;
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .learning-card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Icons */
+
+ .learning-icon {
+     width: 75px;
+     height: 75px;
+     margin: 0 auto 25px;
+     border-radius: 50%;
+     background-color: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+ }
+
+ /* Card Text */
+
+ .learning-card h4 {
+     color: #172D46;
+     font-size: 20px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .learning-card p {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.8;
+     margin-bottom: 0;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+     .learning-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* ===================================
+   CLASSES PAGE - ADMISSIONS CTA
+=================================== */
+
+ .classes-admission-cta {
+     background: linear-gradient(135deg,
+             #172D46 0%,
+             #294D70 100%);
+     color: #ffffff;
+     position: relative;
+     overflow: hidden;
+ }
+
+ /* Icon */
+
+ .classes-cta-icon {
+     width: 85px;
+     height: 85px;
+     margin: 0 auto;
+     border-radius: 50%;
+     background-color: rgba(214, 173, 82, 0.15);
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 38px;
+ }
+
+ /* Subtitle */
+
+ .classes-cta-subtitle {
+     color: #D6AD52;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 18px;
+ }
+
+ /* Heading */
+
+ .classes-cta-heading {
+     color: #ffffff;
+     font-size: 42px;
+     font-weight: 700;
+     line-height: 1.3;
+ }
+
+ .classes-cta-heading span {
+     color: #D6AD52;
+ }
+
+ /* Description */
+
+ .classes-cta-description {
+     color: #e2e8f0;
+     font-size: 17px;
+     line-height: 1.9;
+     max-width: 750px;
+     margin-left: auto;
+     margin-right: auto;
+ }
+
+ /* Enquire Button */
+
+ .classes-cta-btn {
+     background-color: #D6AD52;
+     color: #172D46;
+     font-size: 16px;
+     font-weight: 700;
+     padding: 14px 35px;
+     border: 2px solid #D6AD52;
+     border-radius: 8px;
+     transition: all 0.3s ease;
+ }
+
+ .classes-cta-btn:hover {
+     background-color: transparent;
+     color: #D6AD52;
+     border-color: #D6AD52;
+     transform: translateY(-3px);
+ }
+
+ .classes-cta-btn:focus {
+     box-shadow: 0 0 0 4px rgba(214, 173, 82, 0.3);
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+
+     .classes-cta-heading {
+         font-size: 30px;
+     }
+
+     .classes-cta-description {
+         font-size: 15px;
+     }
+
+     .classes-cta-btn {
+         padding: 12px 28px;
+     }
+ }
+
+ /* ===================================
+   FACILITIES PAGE - BANNER
+=================================== */
+
+ .facilities-banner {
+     background: linear-gradient(135deg, #172D46 0%, #294D70 100%);
+     padding: 100px 0;
+     color: #ffffff;
+ }
+
+ .facilities-subtitle {
+     color: #D6AD52;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 3px;
+     margin-bottom: 15px;
+ }
+
+ .facilities-title {
+     color: #ffffff;
+     font-size: 48px;
+     font-weight: 700;
+     margin-bottom: 20px;
+ }
+
+ .facilities-breadcrumb {
+     color: #ffffff;
+     font-size: 16px;
+ }
+
+ .facilities-breadcrumb a {
+     color: #D6AD52;
+     text-decoration: none;
+ }
+
+ .facilities-breadcrumb a:hover {
+     color: #ffffff;
+ }
+
+ @media (max-width: 768px) {
+     .facilities-banner {
+         padding: 70px 0;
+     }
+
+     .facilities-title {
+         font-size: 34px;
+     }
+ }
+
+ /* ===================================
+   FACILITIES PAGE - FACILITY CARDS
+=================================== */
+
+ .school-facilities-section {
+     background-color: #f5f7fa;
+ }
+
+ .school-facilities-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .school-facilities-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .school-facilities-heading span {
+     color: #C59B39;
+ }
+
+ .school-facilities-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.8;
+     max-width: 700px;
+ }
+
+ /* Facility Cards */
+
+ .facility-card {
+     background-color: #ffffff;
+     padding: 35px 30px;
+     border-radius: 15px;
+     border-bottom: 4px solid #D6AD52;
+     box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .facility-card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+ }
+
+ /* Facility Icons */
+
+ .facility-icon {
+     width: 75px;
+     height: 75px;
+     border-radius: 50%;
+     background-color: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+     margin-bottom: 25px;
+ }
+
+ /* Facility Text */
+
+ .facility-card h4 {
+     color: #172D46;
+     font-size: 22px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .facility-card p {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.8;
+     margin-bottom: 0;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+     .school-facilities-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* ===================================
+   FACILITIES - SAFETY & WELL-BEING
+=================================== */
+
+ .safety-section {
+     background-color: #ffffff;
+ }
+
+ .safety-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .safety-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .safety-heading span {
+     color: #C59B39;
+ }
+
+ .safety-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.8;
+     max-width: 700px;
+ }
+
+ /* Safety Cards */
+
+ .safety-card {
+     background-color: #f8f9fb;
+     padding: 35px 25px;
+     border-radius: 15px;
+     border-left: 4px solid #D6AD52;
+     text-align: center;
+     transition: all 0.3s ease;
+ }
+
+ .safety-card:hover {
+     background-color: #172D46;
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+ }
+
+ /* Safety Icons */
+
+ .safety-icon {
+     width: 75px;
+     height: 75px;
+     border-radius: 50%;
+     background-color: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+     margin: 0 auto 25px;
+ }
+
+ .safety-card:hover .safety-icon {
+     background-color: #D6AD52;
+     color: #172D46;
+ }
+
+ /* Safety Card Text */
+
+ .safety-card h4 {
+     color: #172D46;
+     font-size: 20px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .safety-card p {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.8;
+     margin-bottom: 0;
+ }
+
+ .safety-card:hover h4,
+ .safety-card:hover p {
+     color: #ffffff;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+     .safety-heading {
+         font-size: 30px;
+     }
+ }
+
+ /* ===================================
+   FACILITIES - CAMPUS ENVIRONMENT
+=================================== */
+
+ .campus-environment-section {
+     background-color: #f5f7fa;
+ }
+
+ /* Left Content */
+
+ .campus-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .campus-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     line-height: 1.3;
+     margin-bottom: 25px;
+ }
+
+ .campus-heading span {
+     color: #C59B39;
+ }
+
+ .campus-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.9;
+     margin-bottom: 20px;
+ }
+
+ /* Highlights */
+
+ .campus-highlight {
+     display: flex;
+     align-items: flex-start;
+     gap: 12px;
+     margin-bottom: 18px;
+     color: #172D46;
+     font-size: 16px;
+     font-weight: 500;
+ }
+
+ .campus-highlight i {
+     color: #C59B39;
+     font-size: 20px;
+     flex-shrink: 0;
+ }
+
+ /* Right Feature Container */
+
+ .campus-features {
+     display: flex;
+     flex-direction: column;
+     gap: 20px;
+ }
+
+ /* Individual Feature */
+
+ .campus-feature-item {
+     display: flex;
+     align-items: flex-start;
+     gap: 20px;
+     background-color: #ffffff;
+     padding: 25px;
+     border-radius: 12px;
+     border-left: 4px solid #D6AD52;
+     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .campus-feature-item:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Feature Icons */
+
+ .campus-feature-icon {
+     width: 60px;
+     height: 60px;
+     min-width: 60px;
+     background-color: #172D46;
+     color: #D6AD52;
+     border-radius: 12px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 25px;
+ }
+
+ /* Feature Text */
+
+ .campus-feature-item h4 {
+     color: #172D46;
+     font-size: 20px;
+     font-weight: 700;
+     margin-bottom: 10px;
+ }
+
+ .campus-feature-item p {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.7;
+     margin-bottom: 0;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+
+     .campus-heading {
+         font-size: 30px;
+     }
+
+     .campus-feature-item {
+         padding: 20px;
+         gap: 15px;
+     }
+
+     .campus-feature-icon {
+         width: 50px;
+         height: 50px;
+         min-width: 50px;
+         font-size: 22px;
+     }
+
+     .campus-feature-item h4 {
+         font-size: 18px;
+     }
+ }
+
+ /* ===================================
+   FACILITIES PAGE - ENQUIRY CTA
+=================================== */
+
+ .facilities-cta-section {
+     background: linear-gradient(135deg,
+             #172D46 0%,
+             #294D70 100%);
+     color: #ffffff;
+     position: relative;
+     overflow: hidden;
+ }
+
+ /* Icon */
+
+ .facilities-cta-icon {
+     width: 85px;
+     height: 85px;
+     margin: 0 auto;
+     border-radius: 50%;
+     background-color: rgba(214, 173, 82, 0.15);
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 38px;
+ }
+
+ /* Subtitle */
+
+ .facilities-cta-subtitle {
+     color: #D6AD52;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 18px;
+ }
+
+ /* Heading */
+
+ .facilities-cta-heading {
+     color: #ffffff;
+     font-size: 42px;
+     font-weight: 700;
+     line-height: 1.3;
+ }
+
+ .facilities-cta-heading span {
+     color: #D6AD52;
+ }
+
+ /* Description */
+
+ .facilities-cta-description {
+     color: #e2e8f0;
+     font-size: 17px;
+     line-height: 1.9;
+     max-width: 750px;
+     margin-left: auto;
+     margin-right: auto;
+ }
+
+ /* Enquire Now Button */
+
+ .facilities-cta-btn {
+     background-color: #D6AD52;
+     color: #172D46;
+     font-size: 16px;
+     font-weight: 700;
+     padding: 14px 35px;
+     border: 2px solid #D6AD52;
+     border-radius: 8px;
+     transition: all 0.3s ease;
+ }
+
+ .facilities-cta-btn:hover {
+     background-color: transparent;
+     color: #D6AD52;
+     border-color: #D6AD52;
+     transform: translateY(-3px);
+ }
+
+ .facilities-cta-btn:focus {
+     box-shadow: 0 0 0 4px rgba(214, 173, 82, 0.3);
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+     .facilities-cta-heading {
+         font-size: 30px;
+     }
+
+     .facilities-cta-description {
+         font-size: 15px;
+     }
+
+     .facilities-cta-btn {
+         padding: 12px 28px;
+     }
+ }
+
+ /* ===================================
+   GALLERY PAGE - BANNER
+=================================== */
+
+ .gallery-banner {
+     background: linear-gradient(135deg,
+             #172D46 0%,
+             #294D70 100%);
+     padding: 100px 0;
+     color: #ffffff;
+ }
+
+ /* Subtitle */
+
+ .gallery-banner-subtitle {
+     color: #D6AD52;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 3px;
+     margin-bottom: 15px;
+ }
+
+ /* Heading */
+
+ .gallery-banner-title {
+     color: #ffffff;
+     font-size: 48px;
+     font-weight: 700;
+     margin-bottom: 20px;
+ }
+
+ /* Breadcrumb */
+
+ .gallery-breadcrumb {
+     color: #ffffff;
+     font-size: 16px;
+ }
+
+ .gallery-breadcrumb a {
+     color: #D6AD52;
+     text-decoration: none;
+     transition: color 0.3s ease;
+ }
+
+ .gallery-breadcrumb a:hover {
+     color: #ffffff;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+
+     .gallery-banner {
+         padding: 70px 0;
+     }
+
+     .gallery-banner-title {
+         font-size: 34px;
+     }
+
+     .gallery-banner-subtitle {
+         font-size: 12px;
+         letter-spacing: 2px;
+     }
+ }
+
+ /* ===================================
+   GALLERY PAGE - PHOTO GRID
+=================================== */
+
+ .school-gallery-section {
+     background-color: #f5f7fa;
+ }
+
+ .school-gallery-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .school-gallery-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .school-gallery-heading span {
+     color: #C59B39;
+ }
+
+ .school-gallery-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.8;
+     max-width: 700px;
+ }
+
+ /* Category Filters */
+
+ .gallery-filters {
+     display: flex;
+     justify-content: center;
+     flex-wrap: wrap;
+     gap: 12px;
+ }
+
+ .gallery-filter-btn {
+     background-color: #ffffff;
+     color: #172D46;
+     border: 2px solid #172D46;
+     border-radius: 30px;
+     padding: 10px 24px;
+     font-size: 15px;
+     font-weight: 600;
+     cursor: pointer;
+     transition: all 0.3s ease;
+ }
+
+ .gallery-filter-btn:hover,
+ .gallery-filter-btn.active {
+     background-color: #172D46;
+     color: #D6AD52;
+ }
+
+ /* Gallery Cards */
+
+ .gallery-photo-card {
+     background-color: #ffffff;
+     border-radius: 15px;
+     overflow: hidden;
+     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .gallery-photo-card:hover {
+     transform: translateY(-7px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+ }
+
+ /* Photo Placeholders */
+
+ .gallery-placeholder {
+     height: 240px;
+     background: linear-gradient(135deg,
+             #172D46,
+             #294D70);
+     color: #D6AD52;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     gap: 15px;
+ }
+
+ .gallery-placeholder i {
+     font-size: 50px;
+ }
+
+ .gallery-placeholder span {
+     font-size: 15px;
+     font-weight: 600;
+     color: #ffffff;
+ }
+
+ /* Photo Information */
+
+ .gallery-photo-info {
+     padding: 22px;
+ }
+
+ .gallery-photo-info h4 {
+     color: #172D46;
+     font-size: 20px;
+     font-weight: 700;
+     margin-bottom: 8px;
+ }
+
+ .gallery-photo-info p {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 600;
+     margin-bottom: 0;
+ }
+
+ /* Hidden Gallery Items */
+
+ .gallery-item.gallery-hidden {
+     display: none;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+     .school-gallery-heading {
+         font-size: 30px;
+     }
+
+     .gallery-placeholder {
+         height: 210px;
+     }
+
+     .gallery-filter-btn {
+         padding: 9px 18px;
+         font-size: 14px;
+     }
+ }
+
+ /* Gallery Images */
+
+ .gallery-photo {
+     width: 100%;
+     height: 240px;
+     object-fit: cover;
+     display: block;
+     transition: transform 0.4s ease;
+ }
+
+ .gallery-photo-card {
+     overflow: hidden;
+ }
+
+ .gallery-photo-card:hover .gallery-photo {
+     transform: scale(1.05);
+ }
+
+ @media (max-width: 768px) {
+     .gallery-photo {
+         height: 210px;
+     }
+ }
+
+ /* ===================================
+   GALLERY PAGE - ADMISSION CTA
+=================================== */
+
+ .gallery-cta-section {
+     background: linear-gradient(135deg,
+             #172D46 0%,
+             #294D70 100%);
+     color: #ffffff;
+ }
+
+ /* Icon */
+
+ .gallery-cta-icon {
+     width: 85px;
+     height: 85px;
+     margin: 0 auto 25px;
+     border-radius: 50%;
+     background-color: rgba(214, 173, 82, 0.15);
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 38px;
+ }
+
+ /* Subtitle */
+
+ .gallery-cta-subtitle {
+     color: #D6AD52;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 18px;
+ }
+
+ /* Heading */
+
+ .gallery-cta-heading {
+     color: #ffffff;
+     font-size: 42px;
+     font-weight: 700;
+     line-height: 1.3;
+ }
+
+ .gallery-cta-heading span {
+     color: #D6AD52;
+ }
+
+ /* Description */
+
+ .gallery-cta-description {
+     color: #e2e8f0;
+     font-size: 17px;
+     line-height: 1.9;
+     max-width: 750px;
+     margin-left: auto;
+     margin-right: auto;
+ }
+
+ /* Button */
+
+ .gallery-cta-btn {
+     background-color: #D6AD52;
+     color: #172D46;
+     font-size: 16px;
+     font-weight: 700;
+     padding: 14px 35px;
+     border: 2px solid #D6AD52;
+     border-radius: 8px;
+     transition: all 0.3s ease;
+ }
+
+ .gallery-cta-btn:hover {
+     background-color: transparent;
+     color: #D6AD52;
+     border-color: #D6AD52;
+     transform: translateY(-3px);
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+     .gallery-cta-heading {
+         font-size: 30px;
+     }
+
+     .gallery-cta-description {
+         font-size: 15px;
+     }
+ }
+
+
+ /* ===================================
+   CONTACT PAGE - BANNER
+=================================== */
+
+ .contact-banner {
+     background: linear-gradient(135deg,
+             #172D46 0%,
+             #294D70 100%);
+     padding: 100px 0;
+     color: #ffffff;
+ }
+
+ .contact-banner-subtitle {
+     color: #D6AD52;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 3px;
+     margin-bottom: 15px;
+ }
+
+ .contact-banner-title {
+     color: #ffffff;
+     font-size: 48px;
+     font-weight: 700;
+     margin-bottom: 20px;
+ }
+
+ .contact-breadcrumb {
+     color: #ffffff;
+     font-size: 16px;
+ }
+
+ .contact-breadcrumb a {
+     color: #D6AD52;
+     text-decoration: none;
+     transition: color 0.3s ease;
+ }
+
+ .contact-breadcrumb a:hover {
+     color: #ffffff;
+ }
+
+ @media (max-width: 768px) {
+     .contact-banner {
+         padding: 70px 0;
+     }
+
+     .contact-banner-title {
+         font-size: 34px;
+     }
+
+     .contact-banner-subtitle {
+         font-size: 12px;
+         letter-spacing: 2px;
+     }
+ }
+
+ /* ===================================
+   CONTACT PAGE - INFORMATION CARDS
+=================================== */
+
+ .contact-info-section {
+     background-color: #f5f7fa;
+ }
+
+ .contact-info-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .contact-info-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .contact-info-heading span {
+     color: #C59B39;
+ }
+
+ .contact-info-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.8;
+     max-width: 700px;
+ }
+
+ /* Contact Cards */
+
+ .contact-info-card {
+     background-color: #ffffff;
+     padding: 35px 22px;
+     border-radius: 15px;
+     border-bottom: 4px solid #D6AD52;
+     text-align: center;
+     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+     transition: transform 0.3s ease,
+         box-shadow 0.3s ease;
+ }
+
+ .contact-info-card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+ }
+
+ /* Icons */
+
+ .contact-info-icon {
+     width: 75px;
+     height: 75px;
+     border-radius: 50%;
+     background-color: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+     margin: 0 auto 25px;
+ }
+
+ /* Card Text */
+
+ .contact-info-card h4 {
+     color: #172D46;
+     font-size: 20px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .contact-info-card p {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.9;
+     margin-bottom: 0;
+     overflow-wrap: anywhere;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+     .contact-info-heading {
+         font-size: 30px;
+     }
+ }
+
+
+ /* ===================================
+   CONTACT PAGE - ENQUIRY FORM
+=================================== */
+
+ .contact-form-section {
+     background-color: #ffffff;
+ }
+
+ /* Left Side */
+
+ .contact-form-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .contact-form-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     line-height: 1.3;
+     margin-bottom: 25px;
+ }
+
+ .contact-form-heading span {
+     color: #C59B39;
+ }
+
+ .contact-form-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.9;
+     margin-bottom: 20px;
+ }
+
+ /* Highlights */
+
+ .contact-form-highlight {
+     display: flex;
+     align-items: center;
+     gap: 12px;
+     margin-bottom: 18px;
+     color: #172D46;
+     font-size: 16px;
+     font-weight: 500;
+ }
+
+ .contact-form-highlight i {
+     color: #C59B39;
+     font-size: 20px;
+ }
+
+ /* Form Card */
+
+ .contact-form-card {
+     background-color: #f5f7fa;
+     padding: 40px;
+     border-radius: 15px;
+     border-top: 4px solid #D6AD52;
+     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+ }
+
+ .contact-form-card-title {
+     color: #172D46;
+     font-size: 26px;
+     font-weight: 700;
+ }
+
+ /* Form Labels */
+
+ .contact-form-card .form-label {
+     color: #172D46;
+     font-size: 15px;
+     font-weight: 600;
+     margin-bottom: 8px;
+ }
+
+ /* Inputs */
+
+ .contact-input {
+     border: 1px solid #d5dce5;
+     border-radius: 8px;
+     padding: 13px 15px;
+     font-size: 15px;
+     color: #172D46;
+     background-color: #ffffff;
+ }
+
+ .contact-input:focus {
+     border-color: #D6AD52;
+     box-shadow: 0 0 0 3px rgba(214, 173, 82, 0.2);
+     outline: none;
+ }
+
+ /* Submit Button */
+
+ .contact-submit-btn {
+     background-color: #172D46;
+     color: #ffffff;
+     border: 2px solid #172D46;
+     padding: 13px 32px;
+     border-radius: 8px;
+     font-size: 16px;
+     font-weight: 700;
+     transition: all 0.3s ease;
+ }
+
+ .contact-submit-btn:hover {
+     background-color: #D6AD52;
+     color: #172D46;
+     border-color: #D6AD52;
+ }
+
+ /* Form Note */
+
+ .contact-form-note {
+     color: #6c757d;
+     font-size: 13px;
+     line-height: 1.6;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+     .contact-form-heading {
+         font-size: 30px;
+     }
+
+     .contact-form-card {
+         padding: 25px 20px;
+     }
+
+     .contact-submit-btn {
+         width: 100%;
+     }
+ }
+
+
+ /* ===================================
+   CONTACT PAGE - SCHOOL LOCATION
+=================================== */
+
+ .school-location-section {
+     background-color: #f5f7fa;
+ }
+
+ /* Section Heading */
+
+ .location-subtitle {
+     color: #C59B39;
+     font-size: 14px;
+     font-weight: 700;
+     letter-spacing: 2px;
+     margin-bottom: 15px;
+ }
+
+ .location-heading {
+     color: #172D46;
+     font-size: 38px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .location-heading span {
+     color: #C59B39;
+ }
+
+ .location-description {
+     color: #555555;
+     font-size: 16px;
+     line-height: 1.8;
+     max-width: 700px;
+ }
+
+ /* Location Information Card */
+
+ .location-info-card {
+     background-color: #ffffff;
+     padding: 35px 30px;
+     border-radius: 15px;
+     border-top: 4px solid #D6AD52;
+     box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+ }
+
+ .location-icon {
+     width: 70px;
+     height: 70px;
+     border-radius: 50%;
+     background-color: #172D46;
+     color: #D6AD52;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 28px;
+     margin-bottom: 25px;
+ }
+
+ .location-info-card h3 {
+     color: #172D46;
+     font-size: 24px;
+     font-weight: 700;
+     margin-bottom: 18px;
+ }
+
+ .location-info-card>p {
+     color: #555555;
+     font-size: 15px;
+     line-height: 1.8;
+ }
+
+ /* Address */
+
+ .location-address {
+     display: flex;
+     align-items: flex-start;
+     gap: 15px;
+     padding: 20px 0;
+     margin: 20px 0;
+     border-top: 1px solid #e5e8ec;
+     border-bottom: 1px solid #e5e8ec;
+ }
+
+ .location-address>i {
+     color: #C59B39;
+     font-size: 23px;
+ }
+
+ .location-address strong {
+     display: block;
+     color: #172D46;
+     margin-bottom: 8px;
+ }
+
+ .location-address p {
+     color: #555555;
+     font-size: 14px;
+     line-height: 1.8;
+ }
+
+ /* Directions Button */
+
+ .location-direction-btn {
+     background-color: #172D46;
+     color: #ffffff;
+     border: 2px solid #172D46;
+     border-radius: 8px;
+     padding: 12px 20px;
+     font-size: 15px;
+     font-weight: 700;
+     transition: all 0.3s ease;
+ }
+
+ .location-direction-btn:hover {
+     background-color: #D6AD52;
+     color: #172D46;
+     border-color: #D6AD52;
+ }
+
+ /* Map Placeholder */
+
+ .location-map-placeholder {
+     min-height: 380px;
+     background: linear-gradient(135deg,
+             #172D46,
+             #294D70);
+     border-radius: 15px;
+     padding: 40px 25px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+ }
+
+ .location-map-icon {
+     color: #D6AD52;
+     font-size: 65px;
+     display: block;
+     margin-bottom: 25px;
+ }
+
+ .location-map-placeholder h3 {
+     color: #ffffff;
+     font-size: 27px;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .location-map-placeholder p {
+     color: #e2e8f0;
+     font-size: 16px;
+     line-height: 1.8;
+ }
+
+ .location-map-note {
+     display: inline-block;
+     color: #D6AD52;
+     border: 1px solid #D6AD52;
+     padding: 9px 20px;
+     border-radius: 30px;
+     font-size: 14px;
+     font-weight: 600;
+ }
+
+ /* Responsive */
+
+ @media (max-width: 768px) {
+
+     .location-heading {
+         font-size: 30px;
+     }
+
+     .location-info-card {
+         padding: 25px 20px;
+     }
+
+     .location-map-placeholder {
+         min-height: 300px;
+     }
+ }

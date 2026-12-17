@@ -1,0 +1,432 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Our Classes | Patel International School{% endblock %}
+
+{% block content %}
+
+<!-- Classes Banner -->
+<section class="classes-banner">
+    <div class="container text-center">
+
+        <h6 class="classes-subtitle">
+            PATEL INTERNATIONAL SCHOOL
+        </h6>
+
+        <h1 class="classes-title">
+            Our Classes
+        </h1>
+
+        <div class="classes-breadcrumb">
+            <a href="{% url 'home' %}">Home</a>
+            <span class="mx-2">/</span>
+            <span>Academics</span>
+            <span class="mx-2">/</span>
+            <span>Classes</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- Academic Levels Section -->
+<section class="academic-levels-section py-5">
+    <div class="container py-lg-4">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+            <h6 class="levels-subtitle">
+                OUR ACADEMIC PROGRAMMES
+            </h6>
+
+            <h2 class="levels-heading">
+                Explore Our <span>Classes</span>
+            </h2>
+
+            <p class="levels-description mx-auto">
+                Supporting students at every stage of their
+                educational journey through engaging lessons,
+                skill development, and personal growth.
+            </p>
+        </div>
+
+        <!-- Academic Level Cards -->
+        <div class="row g-4">
+
+            <!-- Primary School -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card level-card h-100">
+                    <div class="card-body p-4">
+
+                        <div class="level-icon">
+                            <i class="bi bi-book-fill"></i>
+                        </div>
+
+                        <h3>Primary School</h3>
+
+                        <p class="level-grade">
+                            Classes 1 - 5
+                        </p>
+
+                        <p class="level-description">
+                            Building a strong foundation in
+                            reading, writing, mathematics,
+                            creativity, and communication
+                            through engaging learning
+                            experiences.
+                        </p>
+
+                        <div class="level-footer">
+                            <i class="bi bi-check-circle-fill"></i>
+                            Foundation Learning
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Middle School -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card level-card h-100">
+                    <div class="card-body p-4">
+
+                        <div class="level-icon">
+                            <i class="bi bi-lightbulb-fill"></i>
+                        </div>
+
+                        <h3>Middle School</h3>
+
+                        <p class="level-grade">
+                            Classes 6 - 8
+                        </p>
+
+                        <p class="level-description">
+                            Developing analytical thinking,
+                            scientific understanding,
+                            problem-solving abilities,
+                            and teamwork through
+                            interactive learning.
+                        </p>
+
+                        <div class="level-footer">
+                            <i class="bi bi-check-circle-fill"></i>
+                            Skill Development
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secondary School -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card level-card h-100">
+                    <div class="card-body p-4">
+
+                        <div class="level-icon">
+                            <i class="bi bi-mortarboard-fill"></i>
+                        </div>
+
+                        <h3>Secondary School</h3>
+
+                        <p class="level-grade">
+                            Classes 9 - 10
+                        </p>
+
+                        <p class="level-description">
+                            Strengthening subject knowledge,
+                            critical thinking, leadership,
+                            and examination readiness
+                            while preparing students
+                            for future academic goals.
+                        </p>
+
+                        <div class="level-footer">
+                            <i class="bi bi-check-circle-fill"></i>
+                            Academic Excellence
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Subjects We Offer Section -->
+<section class="subjects-section py-5">
+    <div class="container py-lg-4">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+            <h6 class="subjects-subtitle">
+                EXPLORE OUR SUBJECTS
+            </h6>
+
+            <h2 class="subjects-heading">
+                Subjects <span>We Offer</span>
+            </h2>
+
+            <p class="subjects-description mx-auto">
+                Our academic programme encourages students
+                to develop knowledge, creativity, analytical
+                thinking, and essential skills across
+                different subjects.
+            </p>
+        </div>
+
+        <!-- Subject Cards -->
+        <div class="row g-4">
+
+            <!-- Mathematics -->
+            <div class="col-md-6 col-lg-4">
+                <div class="subject-card h-100">
+                    <div class="subject-icon">
+                        <i class="bi bi-calculator-fill"></i>
+                    </div>
+                    <h4>Mathematics</h4>
+                    <p>
+                        Developing logical reasoning,
+                        numerical abilities, and
+                        problem-solving skills.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Science -->
+            <div class="col-md-6 col-lg-4">
+                <div class="subject-card h-100">
+                    <div class="subject-icon">
+                        <i class="bi bi-lightbulb-fill"></i>
+                    </div>
+                    <h4>Science</h4>
+                    <p>
+                        Exploring scientific concepts
+                        through observation, discovery,
+                        and practical learning.
+                    </p>
+                </div>
+            </div>
+
+            <!-- English -->
+            <div class="col-md-6 col-lg-4">
+                <div class="subject-card h-100">
+                    <div class="subject-icon">
+                        <i class="bi bi-book-half"></i>
+                    </div>
+                    <h4>English</h4>
+                    <p>
+                        Strengthening reading, writing,
+                        speaking, and communication
+                        abilities.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Social Studies -->
+            <div class="col-md-6 col-lg-4">
+                <div class="subject-card h-100">
+                    <div class="subject-icon">
+                        <i class="bi bi-globe-asia-australia"></i>
+                    </div>
+                    <h4>Social Studies</h4>
+                    <p>
+                        Understanding history, geography,
+                        society, culture, and responsible
+                        citizenship.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Computer Education -->
+            <div class="col-md-6 col-lg-4">
+                <div class="subject-card h-100">
+                    <div class="subject-icon">
+                        <i class="bi bi-laptop"></i>
+                    </div>
+                    <h4>Computer Education</h4>
+                    <p>
+                        Introducing digital literacy,
+                        computer fundamentals, and
+                        modern technology skills.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="col-md-6 col-lg-4">
+                <div class="subject-card h-100">
+                    <div class="subject-icon">
+                        <i class="bi bi-translate"></i>
+                    </div>
+                    <h4>Languages</h4>
+                    <p>
+                        Encouraging multilingual
+                        communication, cultural
+                        understanding, and expression.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Learning Experience Section -->
+<section class="learning-experience-section py-5">
+    <div class="container py-lg-4">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+            <h6 class="learning-subtitle">
+                LEARNING BEYOND TEXTBOOKS
+            </h6>
+
+            <h2 class="learning-heading">
+                Our Learning <span>Experience</span>
+            </h2>
+
+            <p class="learning-description mx-auto">
+                We aim to create an engaging and supportive
+                environment where students gain knowledge,
+                develop confidence, and discover their abilities.
+            </p>
+        </div>
+
+        <!-- Learning Experience Cards -->
+        <div class="row g-4">
+
+            <!-- Classroom Activities -->
+            <div class="col-md-6 col-lg-3">
+                <div class="learning-card h-100">
+
+                    <div class="learning-icon">
+                        <i class="bi bi-easel-fill"></i>
+                    </div>
+
+                    <h4>Classroom Activities</h4>
+
+                    <p>
+                        Engaging lessons, discussions,
+                        presentations, and interactive
+                        activities that encourage active
+                        student participation.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Practical Learning -->
+            <div class="col-md-6 col-lg-3">
+                <div class="learning-card h-100">
+
+                    <div class="learning-icon">
+                        <i class="bi bi-gear-fill"></i>
+                    </div>
+
+                    <h4>Practical Learning</h4>
+
+                    <p>
+                        Hands-on experiments, projects,
+                        and creative assignments that
+                        connect theoretical knowledge
+                        with real-world applications.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Assessments -->
+            <div class="col-md-6 col-lg-3">
+                <div class="learning-card h-100">
+
+                    <div class="learning-icon">
+                        <i class="bi bi-clipboard-check-fill"></i>
+                    </div>
+
+                    <h4>Student Assessments</h4>
+
+                    <p>
+                        Regular evaluations, constructive
+                        feedback, and progress monitoring
+                        to support continuous learning
+                        and improvement.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Student Development -->
+            <div class="col-md-6 col-lg-3">
+                <div class="learning-card h-100">
+
+                    <div class="learning-icon">
+                        <i class="bi bi-person-check-fill"></i>
+                    </div>
+
+                    <h4>Student Development</h4>
+
+                    <p>
+                        Encouraging leadership, confidence,
+                        communication, teamwork, and
+                        personal responsibility through
+                        meaningful experiences.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================================
+     ADMISSIONS CALL TO ACTION
+=================================== -->
+<section class="classes-admission-cta py-5">
+    <div class="container py-lg-4">
+
+        <div class="row justify-content-center">
+            <div class="col-lg-9 text-center">
+
+                <!-- Icon -->
+                <div class="classes-cta-icon mb-4">
+                    <i class="bi bi-mortarboard-fill"></i>
+                </div>
+
+                <!-- Heading -->
+                <h6 class="classes-cta-subtitle">
+                    BEGIN YOUR JOURNEY WITH US
+                </h6>
+
+                <h2 class="classes-cta-heading mb-4">
+                    Give Your Child a
+                    <span>Brighter Future</span>
+                </h2>
+
+                <!-- Description -->
+                <p class="classes-cta-description mb-4">
+                    Discover a supportive learning environment
+                    where students are encouraged to explore,
+                    learn, and achieve their full potential.
+                    Take the first step towards a meaningful
+                    educational journey with Patel International
+                    School.
+                </p>
+
+                <!-- Admission Button -->
+                <a href="{% url 'home' %}#admission-enquiry"
+                   class="btn classes-cta-btn">
+
+                    Enquire Now
+
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

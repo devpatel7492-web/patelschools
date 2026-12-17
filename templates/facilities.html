@@ -1,0 +1,428 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Our Facilities | Patel International School{% endblock %}
+
+{% block content %}
+
+<!-- Facilities Banner -->
+<section class="facilities-banner">
+    <div class="container text-center">
+
+        <h6 class="facilities-subtitle">
+            PATEL INTERNATIONAL SCHOOL
+        </h6>
+
+        <h1 class="facilities-title">
+            Our Facilities
+        </h1>
+
+        <div class="facilities-breadcrumb">
+            <a href="{% url 'home' %}">Home</a>
+            <span class="mx-2">/</span>
+            <span>Facilities</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- School Facilities Section -->
+<section class="school-facilities-section py-5">
+    <div class="container py-lg-4">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+            <h6 class="school-facilities-subtitle">
+                OUR INFRASTRUCTURE
+            </h6>
+
+            <h2 class="school-facilities-heading">
+                Explore Our <span>Facilities</span>
+            </h2>
+
+            <p class="school-facilities-description mx-auto">
+                Discover the spaces and resources designed
+                to support learning, creativity, physical
+                development, and student well-being.
+            </p>
+        </div>
+
+        <!-- Facility Cards -->
+        <div class="row g-4">
+
+            <!-- Smart Classrooms -->
+            <div class="col-md-6 col-lg-4">
+                <div class="facility-card h-100">
+                    <div class="facility-icon">
+                        <i class="bi bi-display-fill"></i>
+                    </div>
+
+                    <h4>Smart Classrooms</h4>
+
+                    <p>
+                        Modern learning spaces designed
+                        to support interactive lessons,
+                        digital resources, and engaging
+                        classroom experiences.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Science Laboratory -->
+            <div class="col-md-6 col-lg-4">
+                <div class="facility-card h-100">
+                    <div class="facility-icon">
+                        <i class="bi bi-eyedropper"></i>
+                    </div>
+
+                    <h4>Science Laboratory</h4>
+
+                    <p>
+                        Dedicated spaces for practical
+                        experiments, scientific exploration,
+                        observation, and hands-on learning.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Computer Lab -->
+            <div class="col-md-6 col-lg-4">
+                <div class="facility-card h-100">
+                    <div class="facility-icon">
+                        <i class="bi bi-pc-display"></i>
+                    </div>
+
+                    <h4>Computer Laboratory</h4>
+
+                    <p>
+                        Technology-enabled learning
+                        environments that encourage
+                        digital literacy and computer
+                        education.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Library -->
+            <div class="col-md-6 col-lg-4">
+                <div class="facility-card h-100">
+                    <div class="facility-icon">
+                        <i class="bi bi-book-half"></i>
+                    </div>
+
+                    <h4>School Library</h4>
+
+                    <p>
+                        A welcoming reading environment
+                        that encourages curiosity,
+                        independent study, and a
+                        lifelong love for books.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Sports Facilities -->
+            <div class="col-md-6 col-lg-4">
+                <div class="facility-card h-100">
+                    <div class="facility-icon">
+                        <i class="bi bi-trophy-fill"></i>
+                    </div>
+
+                    <h4>Sports Facilities</h4>
+
+                    <p>
+                        Spaces for physical education,
+                        outdoor activities, teamwork,
+                        fitness, and sportsmanship.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Art and Activity Rooms -->
+            <div class="col-md-6 col-lg-4">
+                <div class="facility-card h-100">
+                    <div class="facility-icon">
+                        <i class="bi bi-palette-fill"></i>
+                    </div>
+
+                    <h4>Art & Activity Rooms</h4>
+
+                    <p>
+                        Creative spaces that encourage
+                        artistic expression, imagination,
+                        collaboration, and extracurricular
+                        participation.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================================
+     SAFETY & STUDENT WELL-BEING
+=================================== -->
+<section class="safety-section py-5">
+    <div class="container py-lg-4">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+
+            <h6 class="safety-subtitle">
+                A CARING LEARNING ENVIRONMENT
+            </h6>
+
+            <h2 class="safety-heading">
+                Safety & <span>Student Well-being</span>
+            </h2>
+
+            <p class="safety-description mx-auto">
+                We believe that a safe, supportive, and
+                welcoming environment is essential for
+                every student's learning and personal growth.
+            </p>
+
+        </div>
+
+        <!-- Safety Cards -->
+        <div class="row g-4">
+
+            <!-- Campus Security -->
+            <div class="col-md-6 col-lg-3">
+                <div class="safety-card h-100">
+
+                    <div class="safety-icon">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+
+                    <h4>Campus Security</h4>
+
+                    <p>
+                        Promoting a secure school environment
+                        through responsible supervision,
+                        clear safety procedures, and
+                        awareness among students.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Hygiene & Cleanliness -->
+            <div class="col-md-6 col-lg-3">
+                <div class="safety-card h-100">
+
+                    <div class="safety-icon">
+                        <i class="bi bi-droplet-fill"></i>
+                    </div>
+
+                    <h4>Hygiene & Cleanliness</h4>
+
+                    <p>
+                        Encouraging healthy habits,
+                        cleanliness, and responsible
+                        hygiene practices throughout
+                        the school environment.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- First Aid -->
+            <div class="col-md-6 col-lg-3">
+                <div class="safety-card h-100">
+
+                    <div class="safety-icon">
+                        <i class="bi bi-heart-pulse-fill"></i>
+                    </div>
+
+                    <h4>First-Aid Support</h4>
+
+                    <p>
+                        Emphasizing preparedness,
+                        timely assistance, and
+                        appropriate responses to
+                        minor injuries and emergencies.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Student-Friendly Environment -->
+            <div class="col-md-6 col-lg-3">
+                <div class="safety-card h-100">
+
+                    <div class="safety-icon">
+                        <i class="bi bi-people-fill"></i>
+                    </div>
+
+                    <h4>Student-Friendly Environment</h4>
+
+                    <p>
+                        Fostering kindness, respect,
+                        inclusion, and positive
+                        relationships to help students
+                        feel valued and supported.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================================
+     CAMPUS ENVIRONMENT SECTION
+=================================== -->
+<section class="campus-environment-section py-5">
+    <div class="container py-lg-4">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Left Content -->
+            <div class="col-lg-6">
+
+                <h6 class="campus-subtitle">
+                    A PLACE TO LEARN AND GROW
+                </h6>
+
+                <h2 class="campus-heading">
+                    Our Campus <span>Environment</span>
+                </h2>
+
+                <p class="campus-description">
+                    At Patel International School, we believe
+                    that a positive learning environment plays
+                    an important role in shaping a student's
+                    academic and personal development.
+                </p>
+
+                <p class="campus-description">
+                    Our vision is to create a welcoming campus
+                    atmosphere that encourages curiosity,
+                    creativity, collaboration, and confidence.
+                </p>
+
+                <div class="campus-highlight">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span>Encouraging curiosity and creativity</span>
+                </div>
+
+                <div class="campus-highlight">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span>Supporting academic and personal growth</span>
+                </div>
+
+                <div class="campus-highlight">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span>Promoting teamwork and positive values</span>
+                </div>
+
+            </div>
+
+            <!-- Right Content -->
+            <div class="col-lg-6">
+
+                <div class="campus-features">
+
+                    <div class="campus-feature-item">
+                        <div class="campus-feature-icon">
+                            <i class="bi bi-buildings-fill"></i>
+                        </div>
+
+                        <div>
+                            <h4>Learning Spaces</h4>
+                            <p>
+                                An environment designed to
+                                encourage focus, participation,
+                                and meaningful learning.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="campus-feature-item">
+                        <div class="campus-feature-icon">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+
+                        <div>
+                            <h4>Collaborative Atmosphere</h4>
+                            <p>
+                                Encouraging students to share
+                                ideas, communicate effectively,
+                                and learn together.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="campus-feature-item">
+                        <div class="campus-feature-icon">
+                            <i class="bi bi-stars"></i>
+                        </div>
+
+                        <div>
+                            <h4>Holistic Development</h4>
+                            <p>
+                                Supporting intellectual,
+                                emotional, social, and
+                                creative development.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ===================================
+     FACILITIES ENQUIRY CTA
+=================================== -->
+<section class="facilities-cta-section py-5">
+    <div class="container py-lg-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-9 text-center">
+
+                <!-- Icon -->
+                <div class="facilities-cta-icon mb-4">
+                    <i class="bi bi-buildings-fill"></i>
+                </div>
+
+                <!-- Subtitle -->
+                <h6 class="facilities-cta-subtitle">
+                    DISCOVER PATEL INTERNATIONAL SCHOOL
+                </h6>
+
+                <!-- Heading -->
+                <h2 class="facilities-cta-heading mb-4">
+                    A Place to <span>Learn, Grow & Succeed</span>
+                </h2>
+
+                <!-- Description -->
+                <p class="facilities-cta-description mb-4">
+                    Explore a learning environment designed
+                    to encourage curiosity, creativity, and
+                    personal development. Connect with our
+                    team to learn more about the school,
+                    its facilities, and admission opportunities.
+                </p>
+
+                <!-- Enquire Now Button -->
+                <a href="{% url 'home' %}#admission-enquiry"
+                   class="btn facilities-cta-btn">
+                    Enquire Now
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

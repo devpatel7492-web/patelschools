@@ -1,0 +1,346 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+About Us | Patel International School
+{% endblock %}
+
+{% block content %}
+
+<!-- About Us Page Banner -->
+<section class="about-page-banner">
+    <div class="container text-center">
+
+        <h6 class="about-page-subtitle">
+            PATEL INTERNATIONAL SCHOOL
+        </h6>
+
+        <h1 class="about-page-heading">
+            About Our School
+        </h1>
+
+        <div class="about-breadcrumb">
+            <a href="{% url 'home' %}">Home</a>
+            <span class="mx-2">/</span>
+            <span>About Us</span>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =====================================
+     ABOUT US - WHO WE ARE SECTION
+===================================== -->
+
+<section class="about-introduction py-5" id="who-we-are">
+    <div class="container py-lg-4">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Left Side: School Introduction -->
+            <div class="col-lg-6">
+
+                <h6 class="about-intro-subtitle">
+                    WHO WE ARE
+                </h6>
+
+                <h2 class="about-intro-heading mb-4">
+                    Welcome to
+                    <span>Patel International School</span>
+                </h2>
+
+                <p class="about-intro-text">
+                    At Patel International School, we believe
+                    that education is the foundation of a
+                    successful and meaningful future.
+                    Our approach focuses on nurturing young
+                    minds through knowledge, creativity,
+                    discipline, and innovation.
+                </p>
+
+                <p class="about-intro-text">
+                    We aim to create a positive and inspiring
+                    learning environment where every child
+                    feels encouraged to discover their
+                    abilities, develop confidence, and
+                    achieve their full potential.
+                </p>
+
+                <p class="about-intro-text">
+                    Beyond academics, we emphasize
+                    character development, leadership,
+                    teamwork, and essential life skills
+                    to prepare students for the challenges
+                    of tomorrow.
+                </p>
+
+                <div class="about-intro-highlight mt-4">
+                    <i class="bi bi-mortarboard-fill"></i>
+                    <span>
+                        Inspiring Minds, Building Bright Futures
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Right Side: School Image -->
+            <div class="col-lg-6">
+
+                <div class="about-intro-image-wrapper">
+
+                    <img
+                        src="{% static 'about_school2.png' %}"
+                        alt="Patel International School campus illustration"
+                        class="img-fluid about-intro-image">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Mission & Vision Section -->
+<section class="mission-vision-section py-5">
+    <div class="container py-lg-4">
+
+        <div class="text-center mb-5">
+            <h6 class="mission-subtitle">OUR PURPOSE</h6>
+            <h2 class="mission-heading">
+                Our Mission <span>& Vision</span>
+            </h2>
+            <p class="text-muted">
+                Guiding our students towards a brighter future.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Mission Card -->
+            <div class="col-lg-6">
+                <div class="card mission-card h-100">
+                    <div class="card-body p-4 p-md-5">
+
+                        <div class="mission-icon">
+                            <i class="bi bi-bullseye"></i>
+                        </div>
+
+                        <h3>Our Mission</h3>
+
+                        <p>
+                            To provide a nurturing and inclusive
+                            learning environment that encourages
+                            academic excellence, creativity,
+                            critical thinking, and strong moral
+                            values, empowering every student
+                            to reach their full potential.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vision Card -->
+            <div class="col-lg-6">
+                <div class="card mission-card h-100">
+                    <div class="card-body p-4 p-md-5">
+
+                        <div class="mission-icon">
+                            <i class="bi bi-eye-fill"></i>
+                        </div>
+
+                        <h3>Our Vision</h3>
+
+                        <p>
+                            To inspire confident, responsible,
+                            and compassionate individuals who
+                            embrace lifelong learning,
+                            innovation, and leadership while
+                            contributing positively to society.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Our Core Values Section -->
+<section class="core-values-section py-5">
+    <div class="container py-lg-4">
+
+        <div class="text-center mb-5">
+            <h6 class="values-subtitle">WHAT WE BELIEVE</h6>
+
+            <h2 class="values-heading">
+                Our Core <span>Values</span>
+            </h2>
+
+            <p class="text-muted">
+                The principles that guide our approach to education.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Excellence -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card value-card h-100 text-center">
+                    <div class="card-body p-4">
+
+                        <div class="value-icon">
+                            <i class="bi bi-award-fill"></i>
+                        </div>
+
+                        <h4>Excellence</h4>
+
+                        <p>
+                            Encouraging every student to
+                            strive for their personal best
+                            in learning and life.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Integrity -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card value-card h-100 text-center">
+                    <div class="card-body p-4">
+
+                        <div class="value-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+
+                        <h4>Integrity</h4>
+
+                        <p>
+                            Building honesty, responsibility,
+                            and strong moral character
+                            in every student.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Creativity -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card value-card h-100 text-center">
+                    <div class="card-body p-4">
+
+                        <div class="value-icon">
+                            <i class="bi bi-lightbulb-fill"></i>
+                        </div>
+
+                        <h4>Creativity</h4>
+
+                        <p>
+                            Inspiring curiosity, imagination,
+                            innovation, and independent
+                            thinking.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Respect -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card value-card h-100 text-center">
+                    <div class="card-body p-4">
+
+                        <div class="value-icon">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+
+                        <h4>Respect</h4>
+
+                        <p>
+                            Promoting kindness, empathy,
+                            teamwork, and appreciation
+                            for others.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Principal's Message Section -->
+<section class="principal-section py-5">
+    <div class="container py-lg-4">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Principal's Image -->
+            <div class="col-lg-5 text-center">
+                <div class="principal-image-wrapper">
+                    <img
+                        src="{% static 'principal.png' %}"
+                        alt="Principal portrait placeholder"
+                        class="img-fluid principal-image">
+                </div>
+            </div>
+
+            <!-- Principal's Message -->
+            <div class="col-lg-7">
+
+                <h6 class="principal-subtitle">
+                    A MESSAGE FROM OUR LEADERSHIP
+                </h6>
+
+                <h2 class="principal-heading mb-4">
+                    Principal's <span>Message</span>
+                </h2>
+
+                <div class="principal-quote-icon">
+                    <i class="bi bi-quote"></i>
+                </div>
+
+                <p class="principal-text">
+                    Welcome to Patel International School,
+                    where we believe that every child
+                    possesses unique talents and
+                    unlimited potential.
+                </p>
+
+                <p class="principal-text">
+                    Our commitment is to create a learning
+                    environment that encourages curiosity,
+                    creativity, discipline, and compassion.
+                    We strive to support every student
+                    in becoming a confident learner and
+                    a responsible individual.
+                </p>
+
+                <p class="principal-text">
+                    Together with our dedicated teachers
+                    and supportive parents, we aim to
+                    make education a meaningful and
+                    enriching journey for every child.
+                </p>
+
+                <div class="principal-signature mt-4">
+                    <h5>School Principal</h5>
+                    <span>Patel International School</span>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+{% endblock %}

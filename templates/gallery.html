@@ -1,0 +1,224 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Gallery | Patel International School{% endblock %}
+
+{% block content %}
+
+<!-- ===================================
+     GALLERY PAGE BANNER
+=================================== -->
+<section class="gallery-banner">
+    <div class="container text-center">
+
+        <!-- Subtitle -->
+        <h6 class="gallery-banner-subtitle">
+            PATEL INTERNATIONAL SCHOOL
+        </h6>
+
+        <!-- Heading -->
+        <h1 class="gallery-banner-title">
+            Our Gallery
+        </h1>
+
+        <!-- Breadcrumb -->
+        <div class="gallery-breadcrumb">
+
+            <a href="{% url 'home' %}">
+                Home
+            </a>
+
+            <span class="mx-2">/</span>
+
+            <span>Gallery</span>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ===================================
+     GALLERY PHOTO GRID
+=================================== -->
+<section class="school-gallery-section py-5">
+    <div class="container py-lg-4">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+            <h6 class="school-gallery-subtitle">
+                MOMENTS AT OUR SCHOOL
+            </h6>
+
+            <h2 class="school-gallery-heading">
+                Explore Our <span>Gallery</span>
+            </h2>
+
+            <p class="school-gallery-description mx-auto">
+                A collection of school life, learning
+                experiences, celebrations, and activities.
+            </p>
+        </div>
+
+        <!-- Gallery Category Buttons -->
+        <div class="gallery-filters text-center mb-5">
+
+            <button type="button"
+                    class="gallery-filter-btn active"
+                    data-filter="all">
+                All Photos
+            </button>
+
+            <button type="button"
+                    class="gallery-filter-btn"
+                    data-filter="campus">
+                Campus
+            </button>
+
+            <button type="button"
+                    class="gallery-filter-btn"
+                    data-filter="academics">
+                Academics
+            </button>
+
+            <button type="button"
+                    class="gallery-filter-btn"
+                    data-filter="sports">
+                Sports
+            </button>
+
+            <button type="button"
+                    class="gallery-filter-btn"
+                    data-filter="events">
+                Events
+            </button>
+
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="row g-4">
+
+            <!-- Campus -->
+            <div class="col-md-6 col-lg-4 gallery-item"
+                 data-category="campus">
+                <div class="gallery-photo-card">
+                    <img src="{% static 'campus2.png' %}" alt="School Campus" class="gallery-photo">
+                    <div class="gallery-photo-info">
+                        <h4>School Campus</h4>
+                        <p>Campus</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Academics -->
+            <div class="col-md-6 col-lg-4 gallery-item"
+                 data-category="academics">
+                <div class="gallery-photo-card">
+                    <img src="{% static 'academics_school3.png' %}" alt="School Campus" class="gallery-photo">
+                    <div class="gallery-photo-info">
+                        <h4>Classroom Learning</h4>
+                        <p>Academics</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sports -->
+            <div class="col-md-6 col-lg-4 gallery-item"
+                 data-category="sports">
+                <div class="gallery-photo-card">
+                    <img src="{% static 'sports.png' %}" alt="School Campus" class="gallery-photo">
+                    <div class="gallery-photo-info">
+                        <h4>Sports Activities</h4>
+                        <p>Sports</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Events -->
+            <div class="col-md-6 col-lg-4 gallery-item"
+                 data-category="events">
+                <div class="gallery-photo-card">
+                    <img src="{% static 'celebrations.png' %}" alt="School Campus" class="gallery-photo">
+                    <div class="gallery-photo-info">
+                        <h4>School Celebrations</h4>
+                        <p>Events</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Campus -->
+            <div class="col-md-6 col-lg-4 gallery-item"
+                 data-category="campus">
+                <div class="gallery-photo-card">
+                   <img src="{% static 'campus.png' %}" alt="School Campus" class="gallery-photo">
+                    <div class="gallery-photo-info">
+                        <h4>Campus Environment</h4>
+                        <p>Campus</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Academics -->
+            <div class="col-md-6 col-lg-4 gallery-item"
+                 data-category="academics">
+                <div class="gallery-photo-card">
+                    <img src="{% static 'lab.png' %}" alt="School Campus" class="gallery-photo">
+                    <div class="gallery-photo-info">
+                        <h4>Computer Education</h4>
+                        <p>Academics</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================================
+     GALLERY ADMISSION CTA
+=================================== -->
+<section class="gallery-cta-section py-5">
+    <div class="container py-lg-4">
+
+        <div class="row justify-content-center">
+            <div class="col-lg-9 text-center">
+
+                <!-- Icon -->
+                <div class="gallery-cta-icon mb-4">
+                    <i class="bi bi-mortarboard-fill"></i>
+                </div>
+
+                <!-- Subtitle -->
+                <h6 class="gallery-cta-subtitle">
+                    BE A PART OF OUR SCHOOL FAMILY
+                </h6>
+
+                <!-- Heading -->
+                <h2 class="gallery-cta-heading mb-4">
+                    Your Child's Journey
+                    <span>Starts Here</span>
+                </h2>
+
+                <!-- Description -->
+                <p class="gallery-cta-description mb-4">
+                    Discover a welcoming learning environment
+                    where students can explore their talents,
+                    build confidence, and create lasting memories.
+                    Connect with us to learn more about
+                    admissions at Patel International School.
+                </p>
+
+                <!-- Button -->
+                <a href="{% url 'home' %}#admission-enquiry"
+                   class="btn gallery-cta-btn">
+                    Enquire Now
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

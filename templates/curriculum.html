@@ -1,0 +1,359 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Curriculum | Patel International School{% endblock %}
+
+{% block content %}
+
+<!-- Curriculum Banner -->
+<section class="curriculum-banner">
+    <div class="container text-center">
+
+        <h6 class="curriculum-subtitle">
+            PATEL INTERNATIONAL SCHOOL
+        </h6>
+
+        <h1 class="curriculum-title">
+            Our Curriculum
+        </h1>
+
+        <div class="curriculum-breadcrumb">
+            <a href="{% url 'home' %}">Home</a>
+            <span class="mx-2">/</span>
+            <span>Academics</span>
+            <span class="mx-2">/</span>
+            <span>Curriculum</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- Our Academic Approach Section -->
+<section class="academic-approach-section py-5">
+    <div class="container py-lg-4">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Left Side: Content -->
+            <div class="col-lg-6">
+
+                <h6 class="academic-subtitle">
+                    OUR LEARNING PHILOSOPHY
+                </h6>
+
+                <h2 class="academic-heading mb-4">
+                    Our Academic <span>Approach</span>
+                </h2>
+
+                <p class="academic-text">
+                    At Patel International School, we believe
+                    that education should go beyond textbooks
+                    and examinations. Our curriculum is designed
+                    to encourage curiosity, creativity, and
+                    independent thinking.
+                </p>
+
+                <p class="academic-text">
+                    We focus on building strong academic
+                    foundations while developing practical
+                    skills, confidence, communication, and
+                    problem-solving abilities.
+                </p>
+
+                <p class="academic-text">
+                    Through interactive teaching methods,
+                    collaborative activities, and meaningful
+                    learning experiences, we aim to prepare
+                    students for future opportunities.
+                </p>
+
+                <div class="academic-highlight mt-4">
+                    <i class="bi bi-book-half"></i>
+                    <span>Learning Today, Leading Tomorrow</span>
+                </div>
+
+            </div>
+
+            <!-- Right Side: Image -->
+            <div class="col-lg-6">
+
+                <div class="academic-image-wrapper">
+                    <img
+                        src="{% static 'academics_school2.png' %}"
+                        alt="Students learning at Patel International School"
+                        class="img-fluid academic-image">
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Curriculum Overview Section -->
+<section class="curriculum-overview py-5">
+    <div class="container py-lg-4">
+
+        <div class="text-center mb-5">
+            <h6 class="overview-subtitle">ACADEMIC PROGRAMMES</h6>
+            <h2 class="overview-heading">
+                Curriculum <span>Overview</span>
+            </h2>
+            <p class="text-muted">
+                Supporting every stage of a student's learning journey.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Primary Education -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card overview-card h-100">
+                    <div class="card-body p-4">
+                        <div class="overview-icon">
+                            <i class="bi bi-book-fill"></i>
+                        </div>
+
+                        <h3>Primary Education</h3>
+                        <p>
+                            Building strong foundations in literacy,
+                            numeracy, creativity, communication,
+                            and essential learning skills.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Middle School -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card overview-card h-100">
+                    <div class="card-body p-4">
+                        <div class="overview-icon">
+                            <i class="bi bi-lightbulb-fill"></i>
+                        </div>
+
+                        <h3>Middle School</h3>
+                        <p>
+                            Encouraging independent thinking,
+                            scientific curiosity, teamwork,
+                            and deeper subject understanding.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secondary Education -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card overview-card h-100">
+                    <div class="card-body p-4">
+                        <div class="overview-icon">
+                            <i class="bi bi-mortarboard-fill"></i>
+                        </div>
+
+                        <h3>Secondary Education</h3>
+                        <p>
+                            Strengthening academic knowledge,
+                            analytical abilities, leadership,
+                            and readiness for higher education.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Teaching Methodology Section -->
+<section class="teaching-methodology py-5">
+    <div class="container py-lg-4">
+
+        <div class="text-center mb-5">
+            <h6 class="teaching-subtitle">HOW WE TEACH</h6>
+            <h2 class="teaching-heading">
+                Our Teaching <span>Methodology</span>
+            </h2>
+            <p class="text-muted">
+                Creating meaningful learning experiences
+                through modern teaching practices.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Interactive Learning -->
+            <div class="col-md-6 col-lg-3">
+                <div class="teaching-card h-100">
+                    <div class="teaching-icon">
+                        <i class="bi bi-chat-dots-fill"></i>
+                    </div>
+                    <h4>Interactive Learning</h4>
+                    <p>
+                        Encouraging discussions, questions,
+                        and active classroom participation
+                        to strengthen understanding.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Practical Learning -->
+            <div class="col-md-6 col-lg-3">
+                <div class="teaching-card h-100">
+                    <div class="teaching-icon">
+                        <i class="bi bi-tools"></i>
+                    </div>
+                    <h4>Practical Learning</h4>
+                    <p>
+                        Connecting classroom knowledge
+                        with experiments, projects, and
+                        hands-on activities.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Technology Integration -->
+            <div class="col-md-6 col-lg-3">
+                <div class="teaching-card h-100">
+                    <div class="teaching-icon">
+                        <i class="bi bi-laptop"></i>
+                    </div>
+                    <h4>Technology Integration</h4>
+                    <p>
+                        Using digital resources and
+                        educational technology to make
+                        learning engaging and effective.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Collaborative Learning -->
+            <div class="col-md-6 col-lg-3">
+                <div class="teaching-card h-100">
+                    <div class="teaching-icon">
+                        <i class="bi bi-people-fill"></i>
+                    </div>
+                    <h4>Collaborative Learning</h4>
+                    <p>
+                        Developing communication,
+                        teamwork, and leadership through
+                        group-based learning activities.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Beyond Academics Section -->
+<section class="beyond-academics py-5">
+    <div class="container py-lg-4">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+            <h6 class="beyond-subtitle">
+                HOLISTIC DEVELOPMENT
+            </h6>
+
+            <h2 class="beyond-heading">
+                Beyond <span>Academics</span>
+            </h2>
+
+            <p class="beyond-description mx-auto">
+                Education goes beyond the classroom.
+                We encourage students to explore their
+                interests, develop essential life skills,
+                and grow into well-rounded individuals.
+            </p>
+        </div>
+
+        <!-- Activity Cards -->
+        <div class="row g-4">
+
+            <!-- Sports -->
+            <div class="col-md-6 col-lg-3">
+                <div class="beyond-card h-100">
+
+                    <div class="beyond-icon">
+                        <i class="bi bi-trophy-fill"></i>
+                    </div>
+
+                    <h4>Sports & Fitness</h4>
+
+                    <p>
+                        Promoting physical fitness,
+                        discipline, teamwork, and
+                        sportsmanship through
+                        recreational activities.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Arts -->
+            <div class="col-md-6 col-lg-3">
+                <div class="beyond-card h-100">
+
+                    <div class="beyond-icon">
+                        <i class="bi bi-palette-fill"></i>
+                    </div>
+
+                    <h4>Arts & Creativity</h4>
+
+                    <p>
+                        Encouraging imagination
+                        and self-expression through
+                        drawing, painting, music,
+                        and creative activities.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Extracurricular Activities -->
+            <div class="col-md-6 col-lg-3">
+                <div class="beyond-card h-100">
+
+                    <div class="beyond-icon">
+                        <i class="bi bi-stars"></i>
+                    </div>
+
+                    <h4>Extracurricular Activities</h4>
+
+                    <p>
+                        Building confidence and
+                        communication skills through
+                        competitions, cultural events,
+                        and student participation.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Life Skills -->
+            <div class="col-md-6 col-lg-3">
+                <div class="beyond-card h-100">
+
+                    <div class="beyond-icon">
+                        <i class="bi bi-people-fill"></i>
+                    </div>
+
+                    <h4>Life Skills</h4>
+
+                    <p>
+                        Developing leadership,
+                        responsibility, empathy,
+                        problem-solving, and
+                        decision-making abilities.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
